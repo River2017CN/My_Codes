@@ -32,7 +32,7 @@ def add_new_info():
 def del_info():
     global stu_list
     del_num = int(input("请输入要删除的序号："))
-    if 1 <= del_num < len(stu_list):
+    if 0 <= del_num < len(stu_list):
         del_flag = input("你确定要删除么？请输入 yes/no ：")
         if del_flag == "yes":
             del stu_list[del_num]
@@ -44,7 +44,7 @@ def modify_info():
     modify_num = int(input("请输入要修改的序号："))
     if 0 <= modify_num < len(stu_list):
         print("你要修改的信息是：")
-        print("name:%s,stu_id:%s,stu_age:%s" % (stu_list[modify_num]['stu_name'].stu_list[modify_num]['stu_id'],stu_list[modify_num]['stu_age']))
+        print("name:%s,stu_id:%s,stu_age:%s" % (stu_list[modify_num]['stu_name'],stu_list[modify_num]['stu_id'],stu_list[modify_num]['stu_age']))
         stu_list[modify_num]['stu_name'] = input("请输入新的姓名：")
         stu_list[modify_num]['stu_id'] = input("请输入新的学号：")
         stu_list[modify_num]['stu_age'] = input("请输入新的年龄：")
