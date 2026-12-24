@@ -1,0 +1,1 @@
+[{'stu_name': 'ºÎ¹Ú…±', 'stu_id': '36', 'stu_age': '20'}, {'stu_name': '1', 'stu_id': '1', 'stu_age': '1'}]
